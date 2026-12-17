@@ -1,4 +1,5 @@
 import HeroPopTrio from "@/components/sections/hero/HeroPopTrio";
+import MenuSection from "@/components/sections/menu/MenuSection";
 import FeaturesMascotClaims from "@/components/sections/features/FeaturesMascotClaims";
 import AboutTiltedPhotoStory from "@/components/sections/about/AboutTiltedPhotoStory";
 import TestimonialBubbleCarousel from "@/components/sections/testimonial/TestimonialBubbleCarousel";
@@ -13,14 +14,14 @@ export default function HomePage() {
         label="Frying to golden perfection"
       />
 
-      <div id="menu" data-webild-section="HeroPopTrio" data-webild-section-id="HeroPopTrio-1" data-section="menu">
+      <div id="hero" data-webild-section="HeroPopTrio" data-webild-section-id="HeroPopTrio-1" data-section="hero">
         <HeroPopTrio
           label="Fresh & Crispy"
           title="Golden Crispy Chicken"
-          description="Enjoy golden, crunchy fried chicken cooked fresh daily. Step inside our local dining spot for juicy flavors and unmatched crunch."
+          description="Enjoy golden, crunchy fried chicken cooked fresh daily. Visit Crunch House in Grafenwöhr for juicy flavors, signature sauces, and unmatched crunch."
           cta={{
-            text: "Visit Us",
-            href: "#faq-pop-rows"
+            text: "Explore Menu",
+            href: "#menu"
           }}
           introDelay={1.1}
           items={[
@@ -44,31 +45,39 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="menu" data-webild-section="MenuSection" data-webild-section-id="MenuSection-1" data-section="menu">
+        <MenuSection
+          label="Crispy & Fresh"
+          title="Crunch House Speisekarte"
+          ariaLabel="Crunch House Speisekarte / Menu"
+        />
+      </div>
+
       <div id="features-mascot-claims-1" data-webild-section="FeaturesMascotClaims" data-webild-section-id="FeaturesMascotClaims-1" data-section="features-mascot-claims-1">
         <FeaturesMascotClaims
-          label="Our Menu"
-          title="Crunch Specialties"
+          label="Why Choose Crunch"
+          title="Crunch House Specialties"
           imageSrc="https://img.b2bpic.net/free-photo/plate-chicken-wings-grunge-black-background_1258-200.jpg"
           imageAlt="plate of chicken wings on Grunge black background"
           claimsLeft={[
             "Golden Tenders",
-            "Fresh Chicken",
-            "Hand Breaded"
+            "100% Fresh Chicken",
+            "Hand Breaded Daily"
           ]}
           claimsRight={[
-            "House Sauces",
-            "Crispy Wings",
-            "Golden Fries"
+            "Signature Sauces",
+            "Crispy Wings & Bites",
+            "Golden Fries & Dips"
           ]}
-          badge="Always Fresh"
+          badge="Fresh Daily"
           stickers={[
             {
               imageSrc: "https://img.b2bpic.net/free-photo/fried-chicken-with-fried-potatoes-celebration_140725-113376.jpg",
-              imageAlt: "Fried chicken with fried potatoes for celebration"
+              imageAlt: "Fried chicken with fried potatoes"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/fried-chicken-wings-fish-sauce_1150-38140.jpg",
-              imageAlt: "Fried chicken wings in fish Sauce"
+              imageAlt: "Fried chicken wings with sauce"
             }
           ]}
           edges="both"
@@ -80,7 +89,7 @@ export default function HomePage() {
         <AboutTiltedPhotoStory
           label="Our Story"
           title="Crispy Chicken Passion"
-          description="Crunch delivers fresh, golden fried chicken crafted with secret spices and bold marinades. Visit our restaurant today for a memorable dining experience."
+          description="Crunch House in Grafenwöhr delivers fresh, golden fried chicken crafted with secret seasonings and delicious signature marinades. Stop by for an unforgettable dining experience!"
           facts={[
             "Fresh daily",
             "10k+ served",
@@ -113,29 +122,29 @@ export default function HomePage() {
           ariaLabel="Customer testimonials carousel"
           items={[
             {
-              quote: "The crispiest fried chicken drumsticks in town. Fresh, hot, and packed with flavor every time.",
+              quote: "The crispiest fried chicken drumsticks and wings in Grafenwöhr! Fresh, hot, and packed with flavor every single time.",
               name: "Holly Brooks",
-              source: "Google"
+              source: "Local Diner"
             },
             {
-              quote: "Crunch is our absolute go-to spot for tender chicken strips and signature house sauce.",
+              quote: "Crunch House is our absolute go-to spot for tender chicken strips and their signature Cheddar Cheese & Bourbon BBQ sauces.",
               name: "Ryan Kelly",
-              source: "Tripadvisor"
+              source: "Local Diner"
             },
             {
-              quote: "Golden crust, juicy inside, and served fast. The best dining experience for chicken lovers!",
+              quote: "Golden crust, juicy inside, and served fast. The best fried chicken experience in the region!",
               name: "Abigail Hayes",
-              source: "Google"
+              source: "Local Diner"
             },
             {
-              quote: "Consistently fresh and perfectly seasoned. You can really taste the quality in every single bite.",
+              quote: "Consistently fresh and perfectly seasoned. The wings and mozzarella sticks are unbeatable.",
               name: "Caleb Hughes",
-              source: "Instagram"
+              source: "Local Diner"
             },
             {
-              quote: "Incredible fried chicken baskets with unbeatable crunch. My family loves visiting in person!",
+              quote: "Incredible chicken baskets with unbeatable crunch. My family loves visiting Crunch House in Grafenwöhr!",
               name: "Jacob Shaw",
-              source: "Google"
+              source: "Local Diner"
             }
           ]}
         />
@@ -169,24 +178,24 @@ export default function HomePage() {
 
       <div id="faq-pop-rows" data-webild-section="FaqPopRows" data-webild-section-id="FaqPopRows-1" data-section="faq-pop-rows">
         <FaqPopRows
-          label="FAQ"
-          title="Got Questions?"
+          label="FAQ & Hours"
+          title="Frequently Asked Questions"
           items={[
             {
-              question: "Where is Crunch located?",
-              answer: "We are located at 123 Chicken Lane in downtown. Stop by anytime for hot, fresh crispy fried chicken cooked to perfection."
+              question: "Where is Crunch House located?",
+              answer: "Crunch House is located at Alte Amberger Straße 21, 92655 Grafenwöhr. Phone: ."
             },
             {
-              question: "Do I need to make a reservation?",
-              answer: "No reservations are needed. Walk-ins are always welcome for dining in our restaurant."
+              question: "What are your opening hours?",
+              answer: "We are open Monday, Wednesday, Thursday & Friday: 11:30–13:30 & 17:00–22:00. Saturday & Sunday: 12:00–14:30 & 17:00–22:00. We are CLOSED on Tuesday."
             },
             {
-              question: "What are your daily opening hours?",
-              answer: "We are open every day from 11:00 AM to 10:00 PM for lunch and dinner."
+              question: "What chicken options do you offer?",
+              answer: "We offer Wings, Tenders, Bites, and Mix Boxes in Small, Medium, and Large portions. You can order them Plain, tossed In Sauce (Original, Sweet Chili, Cheddar Cheese, Bourbon BBQ, Hot Chili), or Half & Half!"
             },
             {
               question: "Is your chicken cooked fresh to order?",
-              answer: "Yes, every batch is seasoned, hand-breaded, and fried fresh so every piece arrives hot and crispy."
+              answer: "Yes! Every batch is seasoned, hand-breaded, and fried fresh to golden perfection so every piece arrives hot and super crispy."
             }
           ]}
           edges="both"
