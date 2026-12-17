@@ -7,14 +7,18 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="panel" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarPillMenu
-          brand="Crunch"
+          brand="Crunch House"
           navItems={[
             {
               name: "Menu",
               href: "#menu"
             },
             {
-              name: "About",
+              name: "Specialties",
+              href: "#features-mascot-claims-1"
+            },
+            {
+              name: "About Us",
               href: "#about-tilted-photo-story"
             },
             {
@@ -22,15 +26,15 @@ export default function Layout() {
               href: "#testimonial-bubble-carousel"
             },
             {
-              name: "Contact",
+              name: "Hours & Info",
               href: "#faq-pop-rows"
             }
           ]}
           cta={{
-            text: "Visit Us",
-            href: "#faq-pop-rows"
+            text: "View Menu",
+            href: "#menu"
           }}
-          note="Fresh, crispy & juicy fried chicken served daily"
+          note="Alte Amberger Straße 21, Grafenwöhr • Tel: "
         />
       </header>
       <main className="flex-grow" data-button="pill" data-card="panel" data-pattern="none">
@@ -38,7 +42,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="contact" data-section="footer">
         <FooterJuggleWordmark
-          brand="Crunch"
+          brand="Crunch House"
           links={[
             {
               text: "Menu",
@@ -53,12 +57,12 @@ export default function Layout() {
               href: "#about-tilted-photo-story"
             },
             {
-              text: "Visit Us",
+              text: "Hours & Contact",
               href: "#faq-pop-rows"
             }
           ]}
-          copyright="© 2026 Crunch Fried Chicken. All rights reserved."
-          tagline="Fresh, crispy, and juicy fried chicken served fresh daily."
+          copyright="© 2026 Crunch House Fried Chicken. Alte Amberger Straße 21, 92655 Grafenwöhr."
+          tagline="Fresh, crispy, and juicy fried chicken served daily in Grafenwöhr."
           items={[
             {
               imageSrc: "https://img.b2bpic.net/free-photo/crispy-fried-chicken-drumsticks-chicken-menu-view_140725-56867.jpg?_wi=2",
