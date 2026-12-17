@@ -1,8 +1,13 @@
+import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import NavbarPillMenu from "@/components/navbars/NavbarPillMenu";
 import FooterJuggleWordmark from "@/components/sections/footer/FooterJuggleWordmark";
+import CookieConsent from "@/components/ui/CookieConsent";
+import PrivacyPolicyModal from "@/components/ui/PrivacyPolicyModal";
 
 export default function Layout() {
+  const [privacyOpen, setPrivacyOpen] = useState(false);
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="panel" data-pattern="none">
       <header data-webild-section="Header">
@@ -22,10 +27,6 @@ export default function Layout() {
               href: "#about-tilted-photo-story"
             },
             {
-              name: "Reviews",
-              href: "#testimonial-bubble-carousel"
-            },
-            {
               name: "Hours & Info",
               href: "#faq-pop-rows"
             }
@@ -34,7 +35,7 @@ export default function Layout() {
             text: "View Menu",
             href: "#menu"
           }}
-          note="Alte Amberger Straße 21, Grafenwöhr • Tel: "
+          note="Alte Amberger Straße 21, Grafenwöhr • Tel: 015259469524"
         />
       </header>
       <main className="flex-grow" data-button="pill" data-card="panel" data-pattern="none">
@@ -61,7 +62,7 @@ export default function Layout() {
               href: "#faq-pop-rows"
             }
           ]}
-          copyright="© 2026 Crunch House Fried Chicken. Alte Amberger Straße 21, 92655 Grafenwöhr."
+          copyright="© 2026 Crunch House Fried Chicken. Alte Amberger Straße 21, 92655 Grafenwöhr • Tel: 015259469524"
           tagline="Fresh, crispy, and juicy fried chicken served daily in Grafenwöhr."
           items={[
             {
@@ -82,7 +83,19 @@ export default function Layout() {
             }
           ]}
         />
+        <div className="py-4 bg-black/40 text-center text-[length:var(--text-small)] text-muted-foreground border-t border-border/30">
+          <button
+            type="button"
+            onClick={() => setPrivacyOpen(true)}
+            className="hover:text-accent transition-colors underline cursor-pointer"
+          >
+            Privacy Policy & Cookie Settings / Datenschutz & Cookies
+          </button>
+        </div>
       </footer>
+
+      <CookieConsent onOpenPrivacy={() => setPrivacyOpen(true)} />
+      <PrivacyPolicyModal isOpen={privacyOpen} onClose={() => setPrivacyOpen(false)} />
     </div>
   );
 }

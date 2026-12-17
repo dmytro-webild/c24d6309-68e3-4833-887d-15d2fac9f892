@@ -2,7 +2,6 @@ import HeroPopTrio from "@/components/sections/hero/HeroPopTrio";
 import MenuSection from "@/components/sections/menu/MenuSection";
 import FeaturesMascotClaims from "@/components/sections/features/FeaturesMascotClaims";
 import AboutTiltedPhotoStory from "@/components/sections/about/AboutTiltedPhotoStory";
-import TestimonialBubbleCarousel from "@/components/sections/testimonial/TestimonialBubbleCarousel";
 import MetricsWaveCounters from "@/components/sections/metrics/MetricsWaveCounters";
 import FaqPopRows from "@/components/sections/faq/FaqPopRows";
 import LoaderStackLayers from "@/components/loaders/LoaderStackLayers";
@@ -92,7 +91,7 @@ export default function HomePage() {
           description="Crunch House in Grafenwöhr delivers fresh, golden fried chicken crafted with secret seasonings and delicious signature marinades. Stop by for an unforgettable dining experience!"
           facts={[
             "Fresh daily",
-            "10k+ served",
+            "Crispy & Juicy",
             "Secret spice",
             "100% fresh"
           ]}
@@ -115,60 +114,25 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial-bubble-carousel" data-webild-section="TestimonialBubbleCarousel" data-webild-section-id="TestimonialBubbleCarousel-1" data-section="testimonial-bubble-carousel">
-        <TestimonialBubbleCarousel
-          label="Customer Reviews"
-          title="Loved by Diners"
-          ariaLabel="Customer testimonials carousel"
-          items={[
-            {
-              quote: "The crispiest fried chicken drumsticks and wings in Grafenwöhr! Fresh, hot, and packed with flavor every single time.",
-              name: "Holly Brooks",
-              source: "Local Diner"
-            },
-            {
-              quote: "Crunch House is our absolute go-to spot for tender chicken strips and their signature Cheddar Cheese & Bourbon BBQ sauces.",
-              name: "Ryan Kelly",
-              source: "Local Diner"
-            },
-            {
-              quote: "Golden crust, juicy inside, and served fast. The best fried chicken experience in the region!",
-              name: "Abigail Hayes",
-              source: "Local Diner"
-            },
-            {
-              quote: "Consistently fresh and perfectly seasoned. The wings and mozzarella sticks are unbeatable.",
-              name: "Caleb Hughes",
-              source: "Local Diner"
-            },
-            {
-              quote: "Incredible chicken baskets with unbeatable crunch. My family loves visiting Crunch House in Grafenwöhr!",
-              name: "Jacob Shaw",
-              source: "Local Diner"
-            }
-          ]}
-        />
-      </div>
-
       <div id="metrics-wave-counters" data-webild-section="MetricsWaveCounters" data-webild-section-id="MetricsWaveCounters-1" data-section="metrics-wave-counters">
         <MetricsWaveCounters
-          label="Our Impact"
-          title="Serving Smiles Daily"
+          label="Our Quality"
+          title="Crispy Excellence Daily"
           items={[
             {
-              value: 10,
-              suffix: "k+",
-              label: "Happy Customers"
+              value: 100,
+              suffix: "%",
+              label: "Fresh Chicken"
+            },
+            {
+              value: 12,
+              suffix: "+",
+              label: "Signature Sauces & Dips"
             },
             {
               value: 100,
               suffix: "%",
-              label: "Fresh Ingredients"
-            },
-            {
-              value: 5,
-              suffix: "+",
-              label: "Years of Crunch"
+              label: "Cooked Fresh To Order"
             }
           ]}
           edges="top"
@@ -183,7 +147,7 @@ export default function HomePage() {
           items={[
             {
               question: "Where is Crunch House located?",
-              answer: "Crunch House is located at Alte Amberger Straße 21, 92655 Grafenwöhr. Phone: ."
+              answer: "Crunch House is located at Alte Amberger Straße 21, 92655 Grafenwöhr. Phone: 015259469524."
             },
             {
               question: "What are your opening hours?",
