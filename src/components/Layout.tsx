@@ -61,7 +61,7 @@ export default function Layout() {
           tagline="Fresh, crispy, and juicy fried chicken served fresh daily."
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/crispy-fried-chicken-drumsticks-chicken-menu-view_140725-56867.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/crispy-fried-chicken-drumsticks-chicken-menu-view_140725-56867.jpg?_wi=2",
               imageAlt: "Crispy fried chicken drumsticks"
             },
             {
@@ -69,11 +69,11 @@ export default function Layout() {
               imageAlt: "Fried chicken wings on dark plate"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-chicken-strips-with-black-olive-lettuce-sauce-plate_141793-4859.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-chicken-strips-with-black-olive-lettuce-sauce-plate_141793-4859.jpg?_wi=2",
               imageAlt: "Fried chicken strips with dipping sauce"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-tasty-chicken-wings-with-greens-tomatoes-light-background-fries-burger-food-meal-lunch-meat-dinner_140725-156978.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-tasty-chicken-wings-with-greens-tomatoes-light-background-fries-burger-food-meal-lunch-meat-dinner_140725-156978.jpg?_wi=2",
               imageAlt: "Tasty fried chicken wings"
             }
           ]}
