@@ -198,7 +198,7 @@ export default function MenuSection({
         addressLabel: "Address",
         address: "Alte Amberger Straße 21, 92655 Grafenwöhr",
         phoneLabel: "Phone / Order",
-        phone: "",
+        phone: "015259469524",
         hoursLabel: "Opening Hours",
         monFri: "Mon, Wed, Thu, Fri: 11:30 – 13:30 & 17:00 – 22:00",
         tue: "Tuesday: CLOSED",
@@ -339,11 +339,11 @@ export default function MenuSection({
         addressLabel: "Adresse",
         address: "Alte Amberger Straße 21, 92655 Grafenwöhr",
         phoneLabel: "Telefon / Bestellung",
-        phone: "",
+        phone: "015259469524",
         hoursLabel: "Öffnungszeiten",
-        monFri: "Mo, Mi, Do, Fr: 11:30 – 13:30 & 17:00 – 22:00 Uhr",
+        monFri: "Mo, Mi, Do, Fr: 11:30 – 13:30 & 17:00 – 22:00",
         tue: "Dienstag: GESCHLOSSEN",
-        satSun: "Sa – So: 12:00 – 14:30 & 17:00 – 22:00 Uhr"
+        satSun: "Sa – So: 12:00 – 14:30 & 17:00 – 22:00"
       },
       flyerNote: "Klicke auf eine Karte, um die originale Speisekarte in hoher Auflösung anzuzeigen."
     }
