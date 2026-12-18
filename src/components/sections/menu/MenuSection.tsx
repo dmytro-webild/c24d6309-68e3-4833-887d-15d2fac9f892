@@ -198,7 +198,7 @@ export default function MenuSection({
         addressLabel: "Address",
         address: "Alte Amberger Straße 21, 92655 Grafenwöhr",
         phoneLabel: "Phone / Order",
-        phone: "015259469524",
+        phone: "+49 152 59469524",
         hoursLabel: "Opening Hours",
         monFri: "Mon, Wed, Thu, Fri: 11:30 – 13:30 & 17:00 – 22:00",
         tue: "Tuesday: CLOSED",
@@ -339,7 +339,7 @@ export default function MenuSection({
         addressLabel: "Adresse",
         address: "Alte Amberger Straße 21, 92655 Grafenwöhr",
         phoneLabel: "Telefon / Bestellung",
-        phone: "015259469524",
+        phone: "+49 152 59469524",
         hoursLabel: "Öffnungszeiten",
         monFri: "Mo, Mi, Do, Fr: 11:30 – 13:30 & 17:00 – 22:00",
         tue: "Dienstag: GESCHLOSSEN",
@@ -403,7 +403,7 @@ export default function MenuSection({
                   {currentT.infoBox.phoneLabel}
                 </h4>
                 {currentT.infoBox.phone ? (
-                  <a href={`tel:${currentT.infoBox.phone}`} className="font-sans text-[length:var(--text-body)] text-foreground/90 hover:text-accent transition-colors">
+                  <a href={`tel:${currentT.infoBox.phone.replace(/\s+/g, "")}`} className="font-sans text-[length:var(--text-body)] text-foreground/90 hover:text-accent transition-colors">
                     {currentT.infoBox.phone}
                   </a>
                 ) : (

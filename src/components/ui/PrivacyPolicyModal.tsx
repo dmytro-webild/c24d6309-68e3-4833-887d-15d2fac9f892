@@ -72,7 +72,7 @@ export default function PrivacyPolicyModal({ isOpen, onClose }: PrivacyPolicyMod
                     <MapPin className="w-4 h-4 text-accent shrink-0" /> Alte Amberger Straße 21, 92655 Grafenwöhr, Germany
                   </span><br />
                   <span className="inline-flex items-center gap-1.5 mt-1 text-foreground font-medium">
-                    <Phone className="w-4 h-4 text-accent shrink-0" /> Phone: <a href="tel:015259469524" className="text-primary underline hover:text-accent transition-colors font-bold">015259469524</a>
+                    <Phone className="w-4 h-4 text-accent shrink-0" /> Phone: <a href="tel:+4915259469524" className="text-primary underline hover:text-accent transition-colors font-bold">+49 152 59469524</a>
                   </span>
                 </p>
               </section>
