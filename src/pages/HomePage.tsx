@@ -147,7 +147,7 @@ export default function HomePage() {
           items={[
             {
               question: "Where is Crunch House located?",
-              answer: "Crunch House is located at Alte Amberger Straße 21, 92655 Grafenwöhr. Phone: 015259469524."
+              answer: "Crunch House is located at Alte Amberger Straße 21, 92655 Grafenwöhr. Phone: +49 152 59469524."
             },
             {
               question: "What are your opening hours?",

@@ -35,7 +35,7 @@ export default function Layout() {
             text: "View Menu",
             href: "#menu"
           }}
-          note="Alte Amberger Straße 21, Grafenwöhr • Tel: 015259469524"
+          note="Alte Amberger Straße 21, Grafenwöhr • Tel: +49 152 59469524"
         />
       </header>
       <main className="flex-grow" data-button="pill" data-card="panel" data-pattern="none">
@@ -62,7 +62,7 @@ export default function Layout() {
               href: "#faq-pop-rows"
             }
           ]}
-          copyright="© 2026 Crunch House Fried Chicken. Alte Amberger Straße 21, 92655 Grafenwöhr • Tel: 015259469524"
+          copyright="© 2026 Crunch House Fried Chicken. Alte Amberger Straße 21, 92655 Grafenwöhr • Tel: +49 152 59469524"
           tagline="Fresh, crispy, and juicy fried chicken served daily in Grafenwöhr."
           items={[
             {
